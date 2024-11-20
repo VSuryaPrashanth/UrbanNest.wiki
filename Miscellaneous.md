@@ -1,4 +1,4 @@
-# **<center><u>Known Issues</u></center>**
+# **Known Issues**
 Here are some known issues or potential challenges that users or developers might encounter in the current version of the Urban Nest:
 
 1. **Limited Search Optimization**:
@@ -32,7 +32,7 @@ Here are some known issues or potential challenges that users or developers migh
 
 ---
 
-# **<center><u>Future Enhancements</u></center>** 
+# **Future Enhancements**
 Potential features and improvements to consider in future versions:
 
 1. **Enhanced Search and Recommendations**:

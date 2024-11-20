@@ -1,13 +1,11 @@
-# **<center><u>Authentication</u></center>**
-
 In the **Urban Nest** developed using the MERN stack, authentication and authorization are implemented to ensure secure access and role-based permissions for different types of users: Renter, Owner, and Admin. Below is a detailed explanation of the techniques and tools used:
 
 ---
 
-### **Authentication Mechanism**
+# **Authentication Mechanism**
 **Authentication** verifies the identity of a user before granting access to the system. The Urban Nest implements authentication using **JSON Web Tokens (JWT)**.
 
-#### Steps Involved:
+## Steps Involved:
 1. **User Registration:**
    - Users (Renters or Owners) register on the app by providing their email, name, password, and role (Renter/Owner).
    - The password is hashed using **bcryptjs** before being stored in the database for enhanced security.
@@ -32,10 +30,10 @@ In the **Urban Nest** developed using the MERN stack, authentication and authori
 
 ---
 
-### **Authorization Mechanism**
+# **Authorization Mechanism**
 **Authorization** determines the level of access and actions a user is allowed to perform based on their role.
 
-#### Middleware for Role-Based Access:
+## Middleware for Role-Based Access:
 - **Auth Middleware:**
   - A middleware function (`authMiddleware.js`) verifies the JWT token sent with the API request.
   - If the token is valid, the user is granted access; otherwise, a `401 Unauthorized` response is returned.
@@ -51,7 +49,7 @@ In the **Urban Nest** developed using the MERN stack, authentication and authori
 
 ---
 
-### **Technical Implementation Details**
+# **Technical Implementation Details**
 
 1. **Token Creation:**
    ```javascript
@@ -101,7 +99,7 @@ In the **Urban Nest** developed using the MERN stack, authentication and authori
 
 ---
 
-### **Security Measures**
+# **Security Measures**
 
 1. **Password Hashing:**
    - All passwords are hashed using **bcryptjs** before being stored in MongoDB.
@@ -124,7 +122,7 @@ In the **Urban Nest** developed using the MERN stack, authentication and authori
 
 ---
 
-### **Example Use Cases**
+# **Example Use Cases**
 
 1. **Renter Accessing Properties:**
    - API request: `GET /api/properties`
@@ -138,5 +136,5 @@ In the **Urban Nest** developed using the MERN stack, authentication and authori
 
 ---
 
-### **Conclusion**
+# **Conclusion**
 The Urban Nest implements a secure and efficient authentication and authorization system using **JWT tokens** for stateless session management and **middleware** for role-based access. This architecture ensures that user data remains secure and each role has appropriate permissions, contributing to a robust and scalable application.

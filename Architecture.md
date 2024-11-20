@@ -1,4 +1,55 @@
-# **<center><u>Architecture</u></center>**
+# 1. **Frontend Architecture: Using React**
+The frontend of the Urban Nest is built using **React.js**, a powerful library for creating dynamic and responsive user interfaces. It follows a component-based architecture to ensure reusability and maintainability.
+
+**Key Components and Features**:
+- **Component Hierarchy**:
+  - **App Component**: Acts as the root component and manages the routing for the entire application.
+  - **Dashboard Component**: Displays a list of rental properties and provides filtering options.
+  - **PropertyDetails Component**: Shows detailed information about a selected property.
+  - **UserProfile Component**: Manages user-specific information such as bookings.
+  - **AdminPanel Component**: Handles admin-specific actions like approving users and properties.
+  - **OwnerPanel Component**: Allows property owners to manage their listings.
+
+- **Routing**:
+  React Router is used to manage routes for different user roles (Renter, Owner, Admin) and app features, ensuring smooth navigation.
+
+- **UI Libraries**:
+  - **Material UI** and **Ant Design (Antd)**: Enhance the UI with pre-built, responsive components.
+  - **Bootstrap**: Provides additional styling flexibility.
+
+- **State Management**:
+  - **Context API** or **Redux** (optional): Used to manage global states such as user authentication and property data.
+
+- **API Communication**:
+  - **Axios**: Handles API requests to interact with the backend, fetching or submitting data efficiently.
+
+# 2. **Backend Architecture: Using Node.js and Express.js**
+The backend is developed with **Node.js** and the **Express.js framework** to handle server-side logic, routing, and API endpoints.
+
+**Key Features and Implementation**:
+- **RESTful API**:
+  The backend exposes RESTful endpoints for CRUD operations on users, properties, and bookings.
+
+- **Authentication and Authorization**:
+  - **JWT (JSON Web Tokens)**: Ensures secure authentication for Renter, Owner, and Admin roles.
+  - Middleware such as `authMiddleware.js` validates user sessions and role-based access.
+
+- **Middleware**:
+  - **CORS**: Allows cross-origin requests for the frontend.
+  - **Body-parser**: Parses incoming request bodies.
+  - **Multer**: Manages file uploads (e.g., property images).
+
+- **Environmental Configurations**:
+  Environment variables are stored in a `.env` file to manage sensitive data like database connection strings and JWT keys.
+
+- **Libraries Used**:
+  - **bcryptjs**: Secures user passwords by hashing them.
+  - **dotenv**: Manages environment variables.
+  - **nodemon**: Automatically restarts the server during development.
+
+# 3. **Database Architecture: Using MongoDB**
+The database uses **MongoDB**, a NoSQL database, to store and manage app data in a flexible, JSON-like format.
+
 ```mermaid
 ---
 title: MongoDB Schema
@@ -37,58 +88,6 @@ erDiagram
     USERS ||--o{ BOOKING: "makes"
     PROPERTY ||--o{ BOOKING: "has"
 ```
-
-## 1. **Frontend Architecture: Using React**
-The frontend of the Urban Nest is built using **React.js**, a powerful library for creating dynamic and responsive user interfaces. It follows a component-based architecture to ensure reusability and maintainability.
-
-**Key Components and Features**:
-- **Component Hierarchy**:
-  - **App Component**: Acts as the root component and manages the routing for the entire application.
-  - **Dashboard Component**: Displays a list of rental properties and provides filtering options.
-  - **PropertyDetails Component**: Shows detailed information about a selected property.
-  - **UserProfile Component**: Manages user-specific information such as bookings.
-  - **AdminPanel Component**: Handles admin-specific actions like approving users and properties.
-  - **OwnerPanel Component**: Allows property owners to manage their listings.
-
-- **Routing**:
-  React Router is used to manage routes for different user roles (Renter, Owner, Admin) and app features, ensuring smooth navigation.
-
-- **UI Libraries**:
-  - **Material UI** and **Ant Design (Antd)**: Enhance the UI with pre-built, responsive components.
-  - **Bootstrap**: Provides additional styling flexibility.
-
-- **State Management**:
-  - **Context API** or **Redux** (optional): Used to manage global states such as user authentication and property data.
-
-- **API Communication**:
-  - **Axios**: Handles API requests to interact with the backend, fetching or submitting data efficiently.
-
-## 2. **Backend Architecture: Using Node.js and Express.js**
-The backend is developed with **Node.js** and the **Express.js framework** to handle server-side logic, routing, and API endpoints.
-
-**Key Features and Implementation**:
-- **RESTful API**:
-  The backend exposes RESTful endpoints for CRUD operations on users, properties, and bookings.
-
-- **Authentication and Authorization**:
-  - **JWT (JSON Web Tokens)**: Ensures secure authentication for Renter, Owner, and Admin roles.
-  - Middleware such as `authMiddleware.js` validates user sessions and role-based access.
-
-- **Middleware**:
-  - **CORS**: Allows cross-origin requests for the frontend.
-  - **Body-parser**: Parses incoming request bodies.
-  - **Multer**: Manages file uploads (e.g., property images).
-
-- **Environmental Configurations**:
-  Environment variables are stored in a `.env` file to manage sensitive data like database connection strings and JWT keys.
-
-- **Libraries Used**:
-  - **bcryptjs**: Secures user passwords by hashing them.
-  - **dotenv**: Manages environment variables.
-  - **nodemon**: Automatically restarts the server during development.
-
-## 3. **Database Architecture: Using MongoDB**
-The database uses **MongoDB**, a NoSQL database, to store and manage app data in a flexible, JSON-like format.
 
 **Database Collections**:
 1. **Users Collection**:

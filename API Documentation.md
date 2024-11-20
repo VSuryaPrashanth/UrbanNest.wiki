@@ -1,15 +1,13 @@
-# **<center><u>API Documentation for Urban Nest</u></center>**
-
-#### Base URL:
+# Base URL:
 ```
 http://localhost:5000/api
 ```
 
 ---
 
-### **1. User Endpoints**
+# **1. User Endpoints**
 
-#### **1.1 User Registration**
+## **1.1 User Registration**
 - **Endpoint:** `/users/register`
 - **Method:** `POST`
 - **Description:** Register a new user as a renter or owner.
@@ -40,7 +38,7 @@ http://localhost:5000/api
     { "message": "Email already exists" }
     ```
 
-#### **1.2 User Login**
+## **1.2 User Login**
 - **Endpoint:** `/users/login`
 - **Method:** `POST`
 - **Description:** Log in an existing user.
@@ -72,9 +70,9 @@ http://localhost:5000/api
 
 ---
 
-### **2. Property Endpoints**
+# **2. Property Endpoints**
 
-#### **2.1 Add Property**
+## **2.1 Add Property**
 - **Endpoint:** `/properties/add`
 - **Method:** `POST`
 - **Description:** Add a new property (Owner only).
@@ -110,7 +108,7 @@ http://localhost:5000/api
     { "message": "Access denied" }
     ```
 
-#### **2.2 Get All Properties**
+## **2.2 Get All Properties**
 - **Endpoint:** `/properties`
 - **Method:** `GET`
 - **Description:** Fetch all properties available for rent.
@@ -135,9 +133,9 @@ http://localhost:5000/api
 
 ---
 
-### **3. Booking Endpoints**
+# **3. Booking Endpoints**
 
-#### **3.1 Create Booking**
+## **3.1 Create Booking**
 - **Endpoint:** `/bookings/create`
 - **Method:** `POST`
 - **Description:** Create a new booking for a property.
@@ -168,7 +166,7 @@ http://localhost:5000/api
     { "message": "Property not available" }
     ```
 
-#### **3.2 Get User Bookings**
+## **3.2 Get User Bookings**
 - **Endpoint:** `/bookings/user`
 - **Method:** `GET`
 - **Description:** Fetch all bookings for the logged-in user.
@@ -195,9 +193,9 @@ http://localhost:5000/api
 
 ---
 
-### **4. Admin Endpoints**
+# **4. Admin Endpoints**
 
-#### **4.1 Approve Owner Account**
+## **4.1 Approve Owner Account**
 - **Endpoint:** `/admin/approve-owner`
 - **Method:** `PATCH`
 - **Description:** Approve a user as an owner.
@@ -223,7 +221,7 @@ http://localhost:5000/api
     { "message": "User not found" }
     ```
 
-#### **4.2 Monitor Activities**
+## **4.2 Monitor Activities**
 - **Endpoint:** `/admin/activity`
 - **Method:** `GET`
 - **Description:** Fetch recent activities (user registrations, bookings, etc.).
@@ -244,9 +242,9 @@ http://localhost:5000/api
 
 ---
 
-### **5. Miscellaneous**
+# **5. Miscellaneous**
 
-#### **5.1 Get Property Details**
+## **5.1 Get Property Details**
 - **Endpoint:** `/properties/:id`
 - **Method:** `GET`
 - **Description:** Fetch detailed information about a specific property.

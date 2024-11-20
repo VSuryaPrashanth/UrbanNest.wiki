@@ -1,14 +1,12 @@
-# **<center><u>Setup Instructions</u></center>**
-
 To set up and run the **Urban Nest** locally, follow the steps below:
 
 ---
 
-## **1. Prerequisites**
+# **1. Prerequisites**
 
 Ensure you have the following installed on your system:
 
-### Software Dependencies:
+## Software Dependencies:
 - **Node.js and npm**:  
   Install the latest version of [Node.js](https://nodejs.org/en/download/), which includes npm.
   ```bash
@@ -26,7 +24,7 @@ Ensure you have the following installed on your system:
 
 ---
 
-## **2. Clone the Repository**
+# **2. Clone the Repository**
 
 To download the project files:
 
@@ -37,9 +35,9 @@ cd Rentify
 
 ---
 
-## **3. Client (Frontend) Setup**
+# **3. Client (Frontend) Setup**
 
-### Steps:
+## Steps:
 1. Navigate to the frontend directory:
    ```bash
    cd client
@@ -76,9 +74,9 @@ cd Rentify
 
 ---
 
-## **4. Server (Backend) Setup**
+# **4. Server (Backend) Setup**
 
-### Steps:
+## Steps:
 1. Navigate to the backend directory:
    ```bash
    cd server
@@ -108,7 +106,7 @@ cd Rentify
 
 ---
 
-## **5. Run the Application Locally**
+# **5. Run the Application Locally**
 
 ### Steps:
 1. **Start the Backend Server**:  
@@ -131,7 +129,7 @@ cd Rentify
 
 ---
 
-## **6. Verify and Test**
+# **6. Verify and Test**
 
 - Open your browser and navigate to `http://localhost:3000`.
 - Test the features like property browsing, user registration, and booking functionalities.

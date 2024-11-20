@@ -1,10 +1,8 @@
-# **<center><u>Folder Structure</u></center>**
-
 To ensure maintainability and scalability of the application, the folder structure for both the **frontend** (React) and **backend** (Node.js) is organized as follows:
 
 ---
 
-#### **1. Client: Structure of the React Frontend**
+# **1. Client: Structure of the React Frontend**
 The React frontend is structured to manage components, assets, and utilities effectively.
 
 ```
@@ -76,7 +74,7 @@ The React frontend is structured to manage components, assets, and utilities eff
 
 ---
 
-#### **2. Server: Organization of the Node.js Backend**
+# **2. Server: Organization of the Node.js Backend**
 The backend is structured to keep models, routes, controllers, and middleware separated, ensuring modularity and ease of testing.
 
 ```
@@ -110,7 +108,7 @@ The backend is structured to keep models, routes, controllers, and middleware se
 
 ---
 
-### Key Features of Folder Structure:
+# Key Features of Folder Structure:
 1. **Modularity**:
    - Separation of concerns between authentication, property management, and booking management.
    - Each module (e.g., **users**, **properties**, **bookings**) has its own model, routes, and controller.
