@@ -1,5 +1,5 @@
 # **<center><u>Known Issues</u></center>**
-Here are some known issues or potential challenges that users or developers might encounter in the current version of the House Rent App:
+Here are some known issues or potential challenges that users or developers might encounter in the current version of the Urban Nest:
 
 1. **Limited Search Optimization**:
    - Filters may not always return the most relevant results due to basic search algorithms.
